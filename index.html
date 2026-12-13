@@ -60,6 +60,54 @@
 <section class="act hero container" id="top">
   <h1 data-i18n="hero_title">Добро пожаловать в GreatStars</h1>
   <p data-i18n="hero_text">Исследуй инопланетные расы, галактики и тайны космоса.</p>
+  <a class="hero-tv-link" href="#greatstars-tv">▶ Открыть ТВ и радио</a>
+</section>
+
+<section class="media-hub container" id="greatstars-tv">
+  <div class="media-heading"><div><span class="media-eyebrow">СМОТРИ · СЛУШАЙ · ИССЛЕДУЙ</span><h2>GreatStars <span>Media</span></h2><p>Телеканалы, кино, ваши видео и радиостанции — выбирайте, что смотреть и слушать.</p></div></div>
+  <div class="media-tabs" role="tablist" aria-label="Разделы медиацентра"><button type="button" role="tab" id="tab-live" aria-controls="panel-live" aria-selected="true" data-media-tab="live">● ТВ каналы</button><button type="button" role="tab" id="tab-films" aria-controls="panel-films" aria-selected="false" data-media-tab="films">🎬 Кинотека</button><button type="button" role="tab" id="tab-videos" aria-controls="panel-videos" aria-selected="false" data-media-tab="videos">▶ Мои видео</button><button type="button" role="tab" id="tab-radio" aria-controls="panel-radio" aria-selected="false" data-media-tab="radio">♫ Радио и музыка</button></div>
+  <div class="media-panel" id="panel-live" role="tabpanel" aria-labelledby="tab-live" data-media-panel="live">
+    <div class="live-layout"><div class="live-main"><div class="live-screen"><div class="live-placeholder" id="live-placeholder"><span>◉</span><strong>Выберите телеканал или фильм</strong><small>Воспроизведение начнётся после выбора</small></div><iframe id="live-frame" title="Прямой эфир" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" hidden></iframe></div><div class="live-info"><div><span class="live-indicator" id="live-indicator">ТВ И КИНО</span><h3 id="live-title">Выберите канал или фильм</h3><p>Для просмотра нужен интернет. Доступность видео зависит от вещателя и региона.</p></div></div></div>
+    <div class="live-channels"><h3>Выберите, что смотреть</h3><div class="channel-filters" aria-label="Фильтр телеканалов и фильмов"><button type="button" data-channel-filter="all" aria-pressed="true">Всё</button><button type="button" data-channel-filter="live">Эфир</button><button type="button" data-channel-filter="action">Боевики</button><button type="button" data-channel-filter="war">Военное</button><button type="button" data-channel-filter="comedy">Комедии</button><button type="button" data-channel-filter="scifi">Фантастика</button></div><h4 class="channel-group-title">Прямой эфир</h4>
+<button type="button" class="live-channel" data-live-kind="live" data-live-title="NASA · МКС" data-live-embed="https://www.youtube-nocookie.com/embed/zY-ep8L9KGQ">◉ <span>NASA · МКС<small>Космос</small></span><b>▶</b></button>
+<button type="button" class="live-channel" data-live-kind="live" data-live-title="DW News" data-live-embed="https://www.youtube.com/embed/live_stream?channel=UCknLrEdhRCp1aegoMqRaCZg">◉ <span>DW News<small>Новости · English</small></span><b>▶</b></button>
+<button type="button" class="live-channel" data-live-kind="live" data-live-title="FRANCE 24" data-live-embed="https://www.youtube.com/embed/live_stream?channel=UCQfwfsi5VrQ8yKZ-UWmAEFg">◉ <span>FRANCE 24<small>Новости · English</small></span><b>▶</b></button>
+<button type="button" class="live-channel" data-live-kind="live" data-live-title="Euronews по-русски" data-live-embed="https://www.youtube.com/embed/live_stream?channel=UCFzJjgVicCtFxJ5B0P_ei8A">◉ <span>Euronews по-русски<small>Новости · Русский</small></span><b>▶</b></button>
+<button type="button" class="live-channel" data-live-kind="live" data-live-title="DW на русском" data-live-embed="https://www.youtube.com/embed/live_stream?channel=UCXoAjrdHFa2hEL3Ug8REC1w">◉ <span>DW на русском<small>Новости · Русский</small></span><b>▶</b></button>
+<h4 class="channel-group-title">Кино по запросу · Мосфильм</h4>
+<button type="button" class="live-channel" data-live-kind="action" data-live-title="Решение о ликвидации · 1–2 серии" data-live-embed="https://www.youtube-nocookie.com/embed/mTcCpSn4xD8">▶ <span>Решение о ликвидации<small>Боевик · 1–2 серии</small></span><b>▶</b></button>
+<button type="button" class="live-channel" data-live-kind="action" data-live-title="Решение о ликвидации · 3–4 серии" data-live-embed="https://www.youtube-nocookie.com/embed/qQ_D_oXLVCk">▶ <span>Решение о ликвидации<small>Боевик · 3–4 серии</small></span><b>▶</b></button>
+<button type="button" class="live-channel" data-live-kind="war" data-live-title="Белый тигр" data-live-embed="https://www.youtube-nocookie.com/embed/Tdu4FUMZq88">▶ <span>Белый тигр<small>Военный фильм</small></span><b>▶</b></button>
+<button type="button" class="live-channel" data-live-kind="comedy" data-live-title="Операция «Ы»" data-live-embed="https://www.youtube-nocookie.com/embed/7ICl3sPny94">▶ <span>Операция «Ы»<small>Комедия · 4K</small></span><b>▶</b></button>
+<button type="button" class="live-channel" data-live-kind="scifi" data-live-title="Солярис" data-live-embed="https://rutube.ru/play/embed/74ef826bbe750918b3baac15c118f1a8/">▶ <span>Солярис<small>Фантастика · 4K</small></span><b>▶</b></button>
+<p class="live-channel-note">Эфиры и фильмы предоставляют их официальные каналы.</p></div></div>
+  </div>
+  <div class="media-panel" id="panel-films" role="tabpanel" aria-labelledby="tab-films" data-media-panel="films" hidden>
+    <div class="film-intro"><div><span class="media-eyebrow">ОФИЦИАЛЬНАЯ КОЛЛЕКЦИЯ</span><h3>Кинотека GreatStars</h3><p>Полные фильмы официального канала «Мосфильм». Выбирайте жанр или ищите по названию. Каталог пополняется при прокрутке.</p></div><span id="film-count" class="film-count"></span></div>
+    <div class="film-player" id="film-player" hidden><iframe id="film-frame" title="Фильм" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="film-player-caption"><strong id="film-title"></strong><button type="button" id="film-close">✕ Закрыть</button></div></div>
+    <label class="film-search"><span>⌕</span><input type="search" id="film-query" placeholder="Найти фильм по названию…" aria-label="Найти фильм по названию"></label>
+    <div class="film-filters" id="film-filters" aria-label="Жанры фильмов"><button type="button" data-film-genre="all" aria-pressed="true">Все</button><button type="button" data-film-genre="action">Боевики</button><button type="button" data-film-genre="comedy">Комедии</button><button type="button" data-film-genre="drama">Драмы</button><button type="button" data-film-genre="scifi">Фантастика</button><button type="button" data-film-genre="war">Военные</button><button type="button" data-film-genre="adventure">Приключения</button><button type="button" data-film-genre="romance">Мелодрамы</button><button type="button" data-film-genre="detective">Детективы</button><button type="button" data-film-genre="family">Семейные</button></div>
+    <p class="film-status" id="film-status" role="status" aria-live="polite"></p><div class="film-grid" id="film-grid"></div><button class="film-more" type="button" id="film-more">Показать ещё фильмы ↓</button>
+    <p class="film-note">Доступность воспроизведения зависит от правообладателя и региона. Зарубежные фильмы вроде «Мстителей» и «Хищника» появятся здесь только при наличии разрешённого полного показа.</p>
+  </div>
+  <div class="media-panel" id="panel-videos" role="tabpanel" aria-labelledby="tab-videos" data-media-panel="videos" hidden><div class="tv-layout">
+    <div class="tv-main"><div class="tv-screen"><video id="tv-player" controls playsinline preload="none" poster="assets/images/galaxy1.jpg" aria-label="Видеоплеер GreatStars"></video><div class="tv-screen-glow" aria-hidden="true"></div></div><div class="tv-now"><div><span class="tv-status-dot"></span><span>Выбрано видео</span><strong id="tv-title">Видео 01</strong></div><div class="tv-controls"><button type="button" id="tv-play">▶ Смотреть</button><button type="button" id="tv-next" aria-label="Следующее видео">Следующее →</button><button type="button" id="tv-fullscreen" aria-label="На весь экран">⛶</button></div></div><label class="tv-continuous"><input type="checkbox" id="tv-continuous" checked> Следующее видео автоматически</label></div>
+    <div class="tv-sidebar"><div class="tv-sidebar-head"><h3>Видеотека</h3><span>Выберите видео</span></div><div class="tv-playlist">      <button type="button" class="tv-track" data-video="assets/video/v_1.mp4" data-title="Видео 01"><span class="tv-track-number">01</span><span class="tv-track-name">Видео 01<small>GreatStars</small></span><span class="tv-track-arrow" aria-hidden="true">▶</span></button>
+      <button type="button" class="tv-track" data-video="assets/video/v_2.mp4" data-title="Видео 02"><span class="tv-track-number">02</span><span class="tv-track-name">Видео 02<small>GreatStars</small></span><span class="tv-track-arrow" aria-hidden="true">▶</span></button>
+      <button type="button" class="tv-track" data-video="assets/video/v_3.mp4" data-title="Видео 03"><span class="tv-track-number">03</span><span class="tv-track-name">Видео 03<small>GreatStars</small></span><span class="tv-track-arrow" aria-hidden="true">▶</span></button>
+      <button type="button" class="tv-track" data-video="assets/video/v_4.mp4" data-title="Видео 04"><span class="tv-track-number">04</span><span class="tv-track-name">Видео 04<small>GreatStars</small></span><span class="tv-track-arrow" aria-hidden="true">▶</span></button>
+      <button type="button" class="tv-track" data-video="assets/video/gena.mp4" data-title="Видео 05"><span class="tv-track-number">05</span><span class="tv-track-name">Видео 05<small>GreatStars</small></span><span class="tv-track-arrow" aria-hidden="true">▶</span></button>
+      <button type="button" class="tv-track" data-video="assets/video/blblbl.mp4" data-title="Видео 06"><span class="tv-track-number">06</span><span class="tv-track-name">Видео 06<small>GreatStars</small></span><span class="tv-track-arrow" aria-hidden="true">▶</span></button></div></div>
+  </div>
+</div>
+  <div class="media-panel" id="panel-radio" role="tabpanel" aria-labelledby="tab-radio" data-media-panel="radio" hidden>
+    <div class="radio-intro"><div><h3>Выберите свою музыку</h3><p>Найдите радиостанцию по названию или выберите жанр. Эфир запустится только по вашему нажатию.</p></div></div>
+    <form class="radio-search" id="radio-search"><input id="radio-query" type="search" placeholder="Название станции или жанр…" aria-label="Поиск радиостанции" required><button type="submit">Найти станции</button></form>
+    <div class="radio-genres" aria-label="Жанры"><button type="button" data-radio-genre="pop">Поп</button><button type="button" data-radio-genre="rock">Рок</button><button type="button" data-radio-genre="jazz">Джаз</button><button type="button" data-radio-genre="electronic">Электроника</button><button type="button" data-radio-genre="classical">Классика</button><button type="button" data-radio-genre="ambient">Эмбиент</button><button type="button" data-radio-genre="hiphop">Хип-хоп</button><button type="button" data-radio-genre="dance">Танцевальная</button><button type="button" data-radio-genre="metal">Метал</button><button type="button" data-radio-genre="blues">Блюз</button><button type="button" data-radio-genre="chillout">Чиллаут</button><button type="button" data-radio-genre="country">Кантри</button><button type="button" data-radio-genre="folk">Фолк</button><button type="button" id="radio-all-genres">Все жанры ↓</button></div>
+    <div class="radio-genre-browser" id="radio-genre-browser" hidden><input type="search" id="radio-genre-query" placeholder="Поиск по всем жанрам…" aria-label="Поиск жанра"><div id="radio-genre-list" class="radio-genre-list"></div><button type="button" id="radio-genre-sentinel" class="radio-load-sentinel">Загрузить ещё жанры</button></div>
+    <p class="radio-status" id="radio-status" role="status" aria-live="polite">Выберите жанр или найдите станцию.</p><div class="radio-results" id="radio-results"></div><button type="button" id="radio-sentinel" class="radio-load-sentinel" hidden>Загрузить ещё станции</button>
+    <div class="radio-player" id="radio-player-box" hidden><div><span class="radio-on-air">● В ЭФИРЕ</span><strong id="radio-title">Радиостанция</strong></div><audio id="radio-audio" controls preload="none"></audio><button type="button" id="radio-stop">Остановить</button></div>
+  </div>
 </section>
 
 <section class="act act container">
@@ -14842,29 +14890,14 @@ XXI век
   </div>
 </section>
 
-<section>
-  <div class="video-box">
-    <video data-src="assets/video/v_1.mp4" muted playsinline preload="metadata" controls></video>
-  </div>
 
-  <div class="video-box">
-    <video data-src="assets/video/v_2.mp4" muted playsinline preload="metadata" controls></video>
-  </div>
-
-  <div class="video-box">
-    <video data-src="assets/video/v_3.mp4" muted playsinline preload="metadata" controls></video>
-  </div>
-
-  <div class="video-box">
-    <video data-src="assets/video/v_4.mp4" muted playsinline preload="metadata" controls></video>
-  </div>
-</section>
 
 
 
 <script>window.gtranslateSettings = {default_language: 'ru', languages: ["ru", "en", "ja", "zh-CN", "zh-TW", "ko", "de", "fr", "es", "pt", "it", "tr", "ar", "hi", "bn", "id", "vi", "th", "fa", "uk", "pl", "nl", "sv", "fi", "cs", "el", "he", "kk", "uz", "az"], wrapper_selector: '.gtranslate_wrapper', native_language_names: true, switcher_horizontal_position: 'right', flag_size: 20};</script>
 <script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/films.js"></script>
 
 
 
