@@ -61,3 +61,27 @@ a{color:inherit;text-decoration:none}button{font:inherit}img{display:block;max-w
 .language-panel{position:fixed;z-index:1002;display:flex;flex-direction:column;width:min(300px,calc(100vw - 24px));max-height:min(560px,70dvh);padding:14px;border:1px solid #80dcff80;border-radius:18px;background:#101d33f8;box-shadow:0 25px 70px #000b,0 0 35px #5bc6ff20;backdrop-filter:blur(24px)}
 .language-panel[hidden]{display:none!important}.language-panel-title{margin:0 0 10px;padding:0 4px;color:#e8f4ff;font-size:15px;font-weight:800}.language-filter{width:100%;margin-bottom:10px;padding:11px 12px;border:1px solid #7cceff55;border-radius:10px;outline:0;background:#081528;color:#f2f9ff;font:500 14px Manrope,system-ui,sans-serif}.language-filter:focus{border-color:#77e4ff;box-shadow:0 0 0 3px #62dfff22}.language-filter::placeholder{color:#a5b7cf}.language-options{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#568eae transparent}.language-option{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:41px;margin:2px 0;padding:8px 10px;border:1px solid transparent;border-radius:9px;background:transparent;color:#e9f4ff;text-align:left;cursor:pointer;font:600 14px Manrope,system-ui,sans-serif}.language-option small{color:#9fb5cc;font-size:10px}.language-option:hover,.language-option:focus-visible,.language-option[aria-pressed=true]{border-color:#65d5ff56;background:#65d5ff1c}.language-option[aria-pressed=true]::before{content:'✓';margin-right:3px;color:#77e2ff}.language-status{padding:0 3px;color:#ffdc99;font-size:12px}.language-status:empty{display:none}
 @media(max-width:600px){.language-control{padding:3px 5px}.language-icon{font-size:15px}.language-toggle{min-width:72px;max-width:105px;padding:5px 2px;font-size:12px}.language-panel{max-height:min(540px,72dvh);border-radius:16px}}
+
+/* Shared mobile route navigation */
+.mobile-dock{display:none}
+@media(max-width:700px){
+  body{padding-bottom:calc(108px + env(safe-area-inset-bottom,0px))}
+  .mobile-dock{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));left:12px;z-index:45;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px;max-width:620px;min-height:69px;margin-inline:auto;padding:6px;border:1px solid #9bdfff66;border-radius:21px;background:linear-gradient(145deg,#172c49ef,#08172bed);box-shadow:0 17px 50px #000b,0 0 30px #4bbfff26,inset 0 1px #ffffff23;backdrop-filter:blur(22px);view-transition-name:mobile-dock}
+  .mobile-dock a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;min-height:55px;padding:5px 1px;border:1px solid transparent;border-radius:15px;color:#aebfd9;text-align:center;transition:color .22s,background .22s,transform .22s,border-color .22s}
+  .mobile-dock a svg{width:22px;height:22px;flex:none;transition:transform .22s}
+  .mobile-dock a span{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:clamp(9px,2.3vw,11px);font-weight:700;line-height:1.15;letter-spacing:-.02em}
+  .mobile-dock a:hover,.mobile-dock a:focus-visible{color:#fff;background:#64dfff18;transform:translateY(-2px)}
+  .mobile-dock a[aria-current='page']{border-color:#7de3ff59;background:linear-gradient(160deg,#24709b8c,#16456891);color:#fff;box-shadow:0 4px 16px #39caff33}
+  .mobile-dock a[aria-current='page']::before{content:'';position:absolute;top:4px;right:10px;width:4px;height:4px;border-radius:50%;background:#8af4ff;box-shadow:0 0 9px #8af4ff}
+  .mobile-dock a[aria-current='page'] svg{color:#7ce8ff;transform:translateY(-1px)}
+  .back-to-top{bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+  .content.container{margin-top:24px;padding:clamp(20px,5vw,36px);border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#172642db,#091629e8);box-shadow:0 20px 60px #0005}
+  .content h1{margin-bottom:22px;color:var(--gold);font:700 clamp(30px,7vw,48px)/1.1 Space Grotesk,Manrope,sans-serif;letter-spacing:-.04em}
+  .content p,.content li{color:#d2e2f5}
+}
+
+@media(prefers-reduced-motion:reduce){.mobile-dock{animation:none}.mobile-dock a,.mobile-dock a svg{transition:none}}
+
+.intro-seen .site-intro{display:none!important}
+@view-transition{navigation:auto}
+::view-transition-old(mobile-dock),::view-transition-new(mobile-dock){animation-duration:.18s}
