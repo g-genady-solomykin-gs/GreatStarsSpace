@@ -17,11 +17,10 @@
       <a href="gallery.html" data-i18n="menu_gallery"></a>
       <a href="lore.html" data-i18n="menu_lore"></a>
     </nav>
-    <div class="lang">
-      <button onclick="setLang('ru')">RU</button>
-      <button onclick="setLang('en')">EN</button>
-      <button onclick="setLang('ja')">JA</button>
-    </div>
+    <div class="language-control" aria-label="Выбор языка сайта">
+    <span class="language-icon" aria-hidden="true">🌐</span>
+    <div class="gtranslate_wrapper"></div>
+  </div>
   </div>
 </header>
 
@@ -36,6 +35,8 @@
   </ul>
 </section>
 
+<script>window.gtranslateSettings = {default_language: 'ru', languages: ["ru", "en", "ja", "zh-CN", "zh-TW", "ko", "de", "fr", "es", "pt", "it", "tr", "ar", "hi", "bn", "id", "vi", "th", "fa", "uk", "pl", "nl", "sv", "fi", "cs", "el", "he", "kk", "uz", "az"], wrapper_selector: '.gtranslate_wrapper', native_language_names: true, switcher_horizontal_position: 'right', flag_size: 20};</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>
