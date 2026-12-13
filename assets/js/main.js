@@ -1,6 +1,7 @@
 let currentLang = 'ru';
 const intro = document.querySelector('.site-intro');
-if (intro) {
+if (intro && document.documentElement.classList.contains('intro-seen')) intro.remove();
+else if (intro) {
   intro.addEventListener('animationend', event => {
     if (event.target === intro && event.animationName === 'intro-exit') intro.remove();
   });
@@ -266,3 +267,4 @@ document.body.append(toTop);
 const updateTopButton = () => toTop.classList.toggle('show', window.scrollY > 700);
 window.addEventListener('scroll', updateTopButton, {passive: true});
 updateTopButton();
+
