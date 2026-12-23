@@ -73,8 +73,10 @@ if (menuButton && menu) {
   window.matchMedia('(min-width: 901px)').addEventListener('change', closeMenu);
 }
 
-// Offer full document view only when its text actually overflows.
-document.querySelectorAll('.act-text').forEach((panel, index) => {
+// Check long documents as they approach the viewport, so the whole archive does not
+// force layout calculations during the first second of page load.
+const textPanels = document.querySelectorAll('.act-text');
+function prepareDocument(panel, index) {
   if (panel.scrollHeight <= panel.clientHeight + 8) return;
   panel.id = `document-text-${index + 1}`;
   const button = document.createElement('button');
@@ -90,7 +92,22 @@ document.querySelectorAll('.act-text').forEach((panel, index) => {
     if (!expanded) panel.closest('.act').scrollIntoView({behavior: 'smooth', block: 'start'});
   });
   panel.parentElement.append(button);
-});
+}
+if ('IntersectionObserver' in window) {
+  const documentObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      prepareDocument(entry.target, Number(entry.target.dataset.documentIndex));
+      observer.unobserve(entry.target);
+    });
+  }, {rootMargin: '600px 0px'});
+  textPanels.forEach((panel, index) => {
+    panel.dataset.documentIndex = index;
+    documentObserver.observe(panel);
+  });
+} else {
+  textPanels.forEach(prepareDocument);
+}
 
 const motionAllowed = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (motionAllowed && 'IntersectionObserver' in window) {
